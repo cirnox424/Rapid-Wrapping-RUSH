@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Supplies
+  - DropZones
+  - Flaps
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: bg
+    uniqueID: 1857975425
+    locked: 0
+  - name: SuppliesIdle
+    uniqueID: 251585425
+    locked: 0
+  - name: GiftBase
+    uniqueID: 3199986707
+    locked: 0
+  - name: GiftWrap
+    uniqueID: 3730382395
+    locked: 0
+  - name: GiftDetails
+    uniqueID: 2152823613
+    locked: 0
+  - name: DraggedItem
+    uniqueID: 2067370375
+    locked: 0
+  - name: UI_World
+    uniqueID: 4160054789
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
